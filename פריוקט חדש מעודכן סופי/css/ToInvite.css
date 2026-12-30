@@ -1,0 +1,66 @@
+/* דף הזמנת אטרקציה - מעודכן לשפה העיצובית החדשה */
+.booking-page { padding: 60px 0 50px; }
+
+.booking-wrapper { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+.booking-header { text-align: right; margin-bottom: 32px; }
+
+.booking-header h1 { 
+    font-size: clamp(2rem, 4vw, 3rem); 
+    line-height: 1.05; 
+    color: var(--secondary-color); 
+    margin-bottom: 10px; 
+}
+
+.booking-container {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(0,0,0,0.05); 
+    border-radius: 30px;
+    padding: 40px 38px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+    backdrop-filter: blur(10px);
+}
+
+.booking-form { display: grid; gap: 18px; }
+.form-group { display: grid; gap: 10px; }
+.form-group label { color: var(--secondary-color); font-weight: 700; }
+
+.form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(43, 156, 209, 0.1);
+}
+
+
+.btn-submit {
+    width: 100%;
+    padding: 16px;
+    
+    background: linear-gradient(90deg, var(--button-start), var(--button-end)) !important;
+    color: white !important;
+    border-radius: 999px !important;
+    font-size: 1.05rem;
+    font-weight: 800;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(90deg, var(--button-hover-start), var(--button-hover-end)) !important;
+    transform: translateY(-2px);
+}
+
+/* רספונסיביות */
+@media (max-width: 768px) {
+    .booking-container { padding: 28px 24px; }
+}

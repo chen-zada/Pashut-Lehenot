@@ -1,0 +1,51 @@
+/* --- אזור תדמית ראשי (Hero Section) --- */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), 
+                url('../files/image/hero-bg.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.hero .btn-hero {
+   
+    background: linear-gradient(90deg, var(--button-start), var(--button-end)) !important;
+    color: #ffffff !important;
+    padding: 14px 40px;
+    font-size: 18px;
+    border-radius: 40px !important;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero .btn-hero:hover {
+    background: linear-gradient(90deg, var(--button-hover-start), var(--button-hover-end)) !important;
+    transform: translateY(-2px);
+}
+
+
+.welcome-section {
+    text-align: center;
+    padding: 50px 5% 20px 5%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.welcome-highlight {
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--primary-color); 
+    display: inline-block;
+    margin-top: 10px;
+}
+
+
+.region-card:hover .region-overlay {
+    background: linear-gradient(to top, var(--primary-color) 30%, rgba(0,0,0,0.2));
+}

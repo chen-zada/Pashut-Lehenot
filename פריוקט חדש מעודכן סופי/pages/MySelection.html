@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">    
+   <link rel="icon" href="../favicon.ico.png" type="image/x-icon">
+    <link rel="stylesheet" href="../css/Style.css">
+    <link rel="stylesheet" href="../css/MySelection.css">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+        
+        <div class="top-bar">
+            <label for="menu-toggle" class="hamburger-btn">☰</label>
+            <a href="MySelection.html" class="my-selection">היעדים שלי 🎒 (3)</a>
+            <div class="logo-area">
+                <a href="../index.html">
+                    <img class="site-logo" src="../files/image/logo.png" alt="לוגו פשוט ליהנות">
+                </a>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="../index.html">🏠 דף הבית</a>
+            <a href="Center.html">🏙️ מרכז</a>
+            <a href="North.html">🌲 צפון</a>
+            <a href="South.html">🐫 דרום</a>
+            <a href="Guide.html">📖 המדריך</a>
+            <a href="ToInvite.html">📅 להזמנת אטרקציה</a>
+        </nav>
+    </header>
+
+    <main class="cart-container">
+        <h1>היעדים שלי</h1>
+
+        <div class="cart-content">
+            <section class="cart-items">
+                <div class="cart-item">
+                    <img src="../files/image/דרום/מצדה.jpg" alt="מצדה" class="item-img">
+                    <div class="item-details">
+                        <h3>מצדה</h3>
+                        <p class="item-price">₪45</p>
+                        <p class="item-description">עלייה קצרה ונוף מרהיב לים המלח. מתאים למשפחות ולכל מי שמחפש חוויה היסטורית.</p>
+                    </div>
+                    <div class="item-quantity">
+                        <label for="qty1">כמות:</label>
+                        <input type="number" id="qty1" value="3" min="1">
+                    </div>
+                    <button class="remove-btn">הסר</button>
+                </div>
+
+                <div class="cart-item">
+                    <img src="../files/image/מרכז/לונה פארק.webp" alt="לונה פארק" class="item-img">
+                    <div class="item-details">
+                        <h3>לונה פארק</h3>
+                        <p class="item-price">₪120</p>
+                        <p class="item-description">פארק הרפתקאות לכל המשפחה, עם מתקנים, משחקים ואווירת כיף במרכז.</p>
+                    </div>
+                    <div class="item-quantity">
+                        <label for="qty2">כמות:</label>
+                        <input type="number" id="qty2" value="1" min="1">
+                    </div>
+                    <button class="remove-btn">הסר</button>
+                </div>
+
+                <div class="cart-item">
+                    <img src="../files/image/צפון/נחל אל על.jpg" alt="נחל אל על" class="item-img">
+                    <div class="item-details">
+                        <h3>נחל אל על</h3>
+                        <p class="item-price">₪10</p>
+                        <p class="item-description">טיול נחל קצר וצלול בצפון עם נוף ירוק ונקודות מים יפות.</p>
+                    </div>
+                    <div class="item-quantity">
+                        <label for="qty3">כמות:</label>
+                        <input type="number" id="qty3" value="1" min="1">
+                    </div>
+                    <button class="remove-btn">הסר</button>
+                </div>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>סיכום הזמנה</h2>
+                <div class="summary-row">
+                    <span>סכום ביניים:</span>
+                    <span>₪265</span>
+                </div>
+                <div class="summary-row">
+                    <span>אישור והנפקת כרטיסים:</span>
+                    <span>חינם</span>
+                </div>
+                <hr>
+                <div class="summary-row total">
+                    <span>סה"כ לתשלום:</span>
+                    <span>₪265</span>
+                </div>
+                <button class="checkout-btn">המשך לתשלום</button>
+            </aside>
+        </div>
+    </main>
+    <footer>
+        <strong>© 2026 כל הזכויות שמורות ל"פשוט ליהנות"</strong>
+    </footer>
+</body>
+</html>

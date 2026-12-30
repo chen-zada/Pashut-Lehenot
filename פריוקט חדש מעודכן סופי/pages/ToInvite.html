@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>פשוט ליהנות - הזמנת אטרקציה</title>
+    <link rel="icon" href="../favicon.ico.png" type="image/x-icon">
+    <link rel="stylesheet" href="../css/Style.css">
+    <link rel="stylesheet" href="../css/ToInvite.css">
+</head>
+<body>  
+   <header>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+    
+    <div class="top-bar">
+        <label for="menu-toggle" class="hamburger-btn">☰</label>
+
+        <a href="MySelection.html" class="my-selection">היעדים שלי 🎒 (3)</a>
+        
+        <div class="logo-area">
+            <a href="../index.html">
+                <img class="site-logo" src="../files/image/logo.png" alt="לוגו פשוט ליהנות">
+            </a>
+        </div>
+    </div>
+    
+    <nav class="nav-links">
+        <a href="../index.html">🏠 דף הבית</a>
+        <a href="Center.html" >🏙️ מרכז</a>
+        <a href="North.html">🌲 צפון</a>
+        <a href="South.html">🐫 דרום</a>
+        <a href="Guide.html">📖 המדריך</a>
+        <a href="ToInvite.html" class="active">📅 להזמנת אטרקציה</a>
+    </nav>
+</header>
+
+    <main>
+        <section class="booking-page">
+            <div class="booking-wrapper">
+                <header class="booking-header">
+                    <h1>📅 הזמנת אטרקציה</h1>
+                    <p>מלא/י את הפרטים ונעזור לך לתאם חוויה מהנה, מתאימה ונוחה לטיול הקרוב.</p>
+                </header>
+
+                <div class="booking-container">
+                   <form action="Success.html" method="GET" class="booking-form">
+                        <div class="form-group">
+                            <label for="full-name">שם מלא</label>
+                            <input type="text" id="full-name" placeholder="יוסי כהן" required>
+                        </div>
+                       
+                        <div class="form-group">
+                         <label for="phone">מספר טלפון:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="050-1234567" required pattern="[0-9\-]{9,10}">
+           
+                        </div>
+                        <div class="form-group">
+                            <label for="email">אימייל</label>
+                            <input type="email" id="email" placeholder="example@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="attraction">שם אטרקציה</label>
+                            <input type="text" id="attraction" placeholder="מצדה / לונה פארק" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="datetime">תאריך ושעה</label>
+                            <input type="datetime-local" id="datetime" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="participants">מס' משתתפים</label>
+                            <input type="number" id="participants" placeholder="כמה אנשים?" min="1" required>
+                        </div>
+                        <button type="submit" class="btn-submit">שלח הזמנה</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <strong>© 2026 כל הזכויות שמורות ל"פשוט ליהנות"</strong>
+</footer>
+</body>
+</html>
